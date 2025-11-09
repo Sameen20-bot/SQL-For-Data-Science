@@ -1,4 +1,4 @@
-use Intro_SQL;
+emp_infouse Intro_SQL;
 
 create table class
 (

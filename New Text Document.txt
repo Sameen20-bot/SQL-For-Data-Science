@@ -1,0 +1,5 @@
+LOAD DATA LOCAL INFILE 'D:\\Sql Practice\\CustomerChurn.csv'
+INTO TABLE customerchurn
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\r\n' IGNORE 1 ROWS;
